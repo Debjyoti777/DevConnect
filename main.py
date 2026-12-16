@@ -25,6 +25,7 @@ from fastapi.middleware.cors import CORSMiddleware
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
+        "http://localhost:5173",
         "https://dev-connect-dj-fccc.vercel.app"
     ],
     allow_credentials=True,
